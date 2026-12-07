@@ -13,7 +13,7 @@
         "@tailwindcss/vite": "^4.3.5",
         "astro": "7.4.14",
         "astro-expressive-code": "^0.44.4",
-        "node-html-parser": "^9.0.12",
+        "node-html-parser": "^9.0.14",
         "sharp": "^0.35.6",
         "tailwindcss": "^4.3.5",
       },
