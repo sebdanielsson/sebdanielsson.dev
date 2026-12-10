@@ -13,7 +13,7 @@
         "@tailwindcss/vite": "^4.3.5",
         "astro": "7.4.14",
         "astro-expressive-code": "^0.44.4",
-        "node-html-parser": "^9.0.16",
+        "node-html-parser": "^9.0.17",
         "sharp": "^0.35.6",
         "tailwindcss": "^4.3.5",
       },
@@ -784,7 +784,7 @@
 
     "node-fetch-native": ["node-fetch-native@1.6.7", "", {}, "sha512-g9yhqoedzIUm0nTnTqAQvueMPVOuIY16bqgAJJC8XOOubYFNwz6IER9qs0Gq2Xd0+CecCKFjtdDTMA4u4xG06Q=="],
 
-    "node-html-parser": ["node-html-parser@9.0.16", "", { "dependencies": { "css-select": "^5.1.0", "entities": "^8.0.0" } }, "sha512-GgbzYGtM3yoHYUjuNVAEX4/I4pTqqNFnlOb7KvCo0XuNARQgNbaJQ2wg0u6nNIeli7WBEQYp+GoYDW8oEbDE4A=="],
+    "node-html-parser": ["node-html-parser@9.0.17", "", { "dependencies": { "css-select": "^5.1.0", "entities": "^8.0.0" } }, "sha512-cFVm8xfv2VCXmrlFY1zXx0Sr1ccR1DkA2O0UUfEMA5MTCt7LNqgyzN8WhhzScyyRbh1gRXzdojbiJAT1VbHFCw=="],
 
     "node-mock-http": ["node-mock-http@1.0.5", "", {}, "sha512-KQyt/wLjG3TAc7DOUhpqWzgd4ERxR80JOlTK5VE5R1S12IaPVN5qkj4klBce9HPG1Njuup4Sb5bljaT34lIyjw=="],
 
